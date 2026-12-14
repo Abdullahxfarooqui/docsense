@@ -6,7 +6,7 @@ Both API keys have hit the **50 requests/day limit** for free models on OpenRout
 
 ### API Key 1 (Old)
 ```
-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
+sk-or-v1-REDACTED
 ```
 - Status: ❌ Rate limit exceeded
 - Remaining: 0/50 requests
@@ -14,7 +14,7 @@ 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
 
 ### API Key 2 (New - Currently Active)
 ```
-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
+sk-or-v1-REDACTED
 ```
 - Status: ❌ Rate limit exceeded  
 - Remaining: 0/50 requests
@@ -215,7 +215,7 @@ If you add credits or wait for reset:
 
 ### Current Configuration
 - **Model**: `google/gemma-2-9b-it:free`
-- **API Key**: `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`
+- **API Key**: `sk-or-v1-REDACTED`
 - **Base URL**: `https://openrouter.ai/api/v1`
 - **Rate Limit**: 0/50 requests remaining
 

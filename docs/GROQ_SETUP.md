@@ -34,7 +34,7 @@
 
 **Example:**
 ```env
-OPENAI_API_KEY=gsk_abc123xyz456def789ghi012jkl345mno678pqr901
+OPENAI_API_KEY=gsk_REDACTED
 ```
 
 ### Step 5: Run Your Application
