@@ -29,7 +29,7 @@ Open your `.env` file and change these lines:
 
 ```bash
 # OLD (OpenRouter - rate limited)
-# OPENAI_API_KEY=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
+# OPENAI_API_KEY=sk-or-v1-REDACTED
 # OPENAI_BASE_URL=https://openrouter.ai/api/v1
 # OPENAI_MODEL=meta-llama/llama-3.2-3b-instruct
 

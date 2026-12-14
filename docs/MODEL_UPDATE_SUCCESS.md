@@ -117,7 +117,7 @@ If you need to switch again, uncomment one of these in `.env`:
 ### Current Configuration
 ```bash
 OPENAI_MODEL=meta-llama/llama-3.3-70b-instruct:free
-OPENAI_API_KEY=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
+OPENAI_API_KEY=sk-or-v1-REDACTED
 OPENAI_BASE_URL=https://openrouter.ai/api/v1
 ```
 
