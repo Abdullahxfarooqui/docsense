@@ -267,10 +267,10 @@ def test_implementation_files():
     
     expected_files = [
         'document_mode.py',
-        'MODE_DETECTION_GUIDE_V3.5.md',
-        'QUICK_REFERENCE_V3.5.md',
-        'V3.5_IMPLEMENTATION_SUMMARY.md',
-        'RELEASE_NOTES_V3.5.md'
+        'docs/MODE_DETECTION_GUIDE_V3.5.md',
+        'docs/QUICK_REFERENCE_V3.5.md',
+        'docs/V3.5_IMPLEMENTATION_SUMMARY.md',
+        'docs/RELEASE_NOTES_V3.5.md'
     ]
     
     base_path = os.path.dirname(os.path.abspath(__file__))
